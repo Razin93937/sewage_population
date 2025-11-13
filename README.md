@@ -1,4 +1,4 @@
-# Sewage Population Analysis Tool
+# Sewage Catchment Population Analysis Tool
 
 A Python-based geospatial analysis tool for estimating the population served by sewage infrastructure. This tool processes sewage line shapefiles and population density raster data to determine the coverage area and population for each sewage collection site.
 
@@ -234,7 +234,7 @@ Contributions are welcome! Please:
 If you use this tool in your research, please cite:
 
 ```
-Sewage Population Analysis Tool
+Sewage Catchment Population Analysis Tool
 https://github.com/razin93937/sewage_population
 ```
 
