@@ -2,6 +2,8 @@
 
 A Python-based geospatial analysis tool for estimating the population served by sewage infrastructure. This tool processes sewage line shapefiles and population density raster data to determine the coverage area and population for each sewage collection site.
 
+![catchment_figure](https://github.com/user-attachments/assets/3c9ea68f-8d08-4cac-9c0c-dc53dd3b937d)
+
 ## Table of Contents
 
 - [Installation](#installation)
